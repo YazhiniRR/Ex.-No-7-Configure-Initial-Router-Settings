@@ -1,5 +1,7 @@
 ## Ex. No: 7 – Configure Initial Router Settings
-# Date: ___________
+# NAME : YAZHINI R R
+# REG NO : 212224100063
+# Date: 26.11.2026
 ________________________________________
 # Objective
 To perform basic router configuration tasks in Cisco Packet Tracer including:<br>
@@ -16,8 +18,8 @@ ________________________________________<br>
 •	Console cable (RS-232 to Console)<br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot here showing Router R1 and PC with console connection)
-________________________________________
+<img width="1917" height="1160" alt="image" src="https://github.com/user-attachments/assets/9c0f4282-901d-4c4b-9907-49fd8f26de95" />
+
 # Procedure
 # Part 1: Verify the Default Router Configuration
 1.	Connect PC → Router R1 using a Console cable.<br>
@@ -80,10 +82,21 @@ ________________________________________
 ________________________________________
 # Output (Attach Screenshots)
 •	Console connection to router<br>
+<img width="1600" height="968" alt="image" src="https://github.com/user-attachments/assets/ac98d3df-c5da-41b6-bb93-3d6d80adae54" />
+
 •	Running configuration before and after<br>
+
+<img width="725" height="290" alt="Screenshot 2026-11-24 174707" src="https://github.com/user-attachments/assets/f3f7571c-7b9e-4656-912c-818395a17543" />
+
+
 •	MOTD banner display<br>
+
+<img width="587" height="210" alt="Screenshot 2026-11-24 174713" src="https://github.com/user-attachments/assets/c1896fac-46ee-4a3d-8eb0-bf7794d0e6f0" />
+
 •	Password prompts<br>
-•	Saved configuration in NVRAM and flash<br>
+
+<img width="675" height="527" alt="Screenshot 2026-11-24 174759" src="https://github.com/user-attachments/assets/7727b0f8-0142-4310-8482-61c0a2574c8b" />
+
 ________________________________________
 # Result
 The router was successfully configured with hostname, banner, encrypted passwords, and secure console access. The configuration was verified and saved to NVRAM and flash, ensuring persistence across reboots.
